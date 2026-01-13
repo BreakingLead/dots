@@ -1,0 +1,2822 @@
+ls
+nushell
+ls
+alacritty -h
+alacritty help
+sudo pacman -S ark
+ark
+gcc
+cd /home/lead/Desktop/pico-8/
+ls
+./pico8_32bit
+pico8_32bit
+chmod 777 pico8_32bit
+pico8_32bit
+./pico8_32bit
+sudo ./pico8_32bit
+ls
+sudo pico8_32bit
+pico8_32bit
+sudo chmod +x pico8_32bit
+sudo pico8_32bit
+pico8_32bit
+./pico8_32bit
+chmod 777 ./pico8_32bit
+./pico8_32bit
+run pico8_32bit
+start 
+start pico8_32bit
+chmod 755 ./pico8_32bit
+start pico8_32bit
+sudo chmod +x pico8
+sudo pacman -S pico8
+sudo pacman -Ss pico8
+cd
+sudo pacman -Ss pico8
+sudo pacman -Ss pic
+sudo pacman -Ss pico
+sudo pacman -Ss pico8
+lsblk
+mount /dev/sda3 /mnt
+sudo mount /dev/sda3 /mnt
+sudo pacman -Ss fcitx5
+sudo vim /etc/pacman.conf
+sudo pacman -Ss fcitx5
+pacman -S fcitx5-im
+sudo pacman -S fcitx5-im
+sudo pacman -S fcitx5-chinese-addons
+fcitx5
+ls
+pacman -S htop
+sudo pacman -S bottom
+zip 
+btm
+pacman -S godot
+sudo pacman -S godot
+pacman -Ss code
+sudo pacman -Ss code
+sudo pacman -Ss vscode
+sudo pacman -S --needed base-devel
+git clone https://aur.archlinux.org/paru.git
+sudo pacman -S base-devel
+git
+sudo pacman -S git
+git clone https://aur.archlinux.org/paru.git
+cd paru
+makepkg -h
+makepkg -si
+pacman -S lxqt
+sudo pacman -S lxqt
+lxqt
+systemctl
+systemctl enable lxqt
+ly
+systemctl start ly
+sddm
+exit
+ls
+mkdir Dev
+paru -Ss vscode
+paru -S visual-studio-code-bin
+load-env { http_proxy: "http://127.0.0.1:7897", https_proxy: "http://127.0.0.1:7897" }
+paru -S visual-studio-code-bin
+ls
+cd Desktop/
+ls
+cd pico-8/
+ls
+./pico8
+./pico8 &
+cat readme_linux.txt
+bat
+sudo pacman -S bat
+bat pico8
+bat pico-8_manual.txt
+start pico8
+code
+cargo init
+cargo run
+pacman -S rust-src
+sudo pacman -S rust-src
+cargo build
+cargo run
+cargo build
+cargo run
+ls
+ssh
+ssh 192.168.100.1
+ping baidu.com
+adb
+sudo pacman -S adb
+sudo pacman -Ss adb
+paru -Ss adb
+clash-meta 
+sudo clash-verge 
+ls
+clash
+clash-verge-service-install 
+sudo clash-verge-service-install 
+clash-verge-service-install -h
+clash-verge-service-instal
+clash-verge-service-install
+whereis clash-verge-service-install
+clash-verge-service-install
+ping baidu.com
+clash-meta
+wine
+sps
+sudo pacman -S wine
+winecfg
+pacman -S wine-mono
+sudo pacman -S wine-mono
+sudo vim /etc/fstab
+ls
+l
+nvim
+sudo pacman -S neovim
+sudo pacman -Syu neovim
+sudo pacman -Syyu
+sudo clash-verge
+sudo pacman -S nvidia
+mkinitcpio 
+pacman -S archinstall
+sudo pacman -S archinstall
+archinstall 
+sudo archinstall 
+ls
+mkinitcpio 
+sudo pacman -S linux
+sudo nvim /etc/mkinitcpio.conf
+sudo pacman -S linux
+nvim
+git clone https://github.com/LazyVim/starter ~/.config/nvim
+nvim
+pacman -S coolretroterm
+sudo pacman -S coolretroterm
+sudo pacman -Ss coolretro
+sudo pacman -Ss cool retro
+sudo pacman -S cool-retro-term
+ls
+nvim
+neofetch
+pacman -S fastfetch
+sudo pacman -S fastfetch
+fastfetch
+this is so weird...
+quit
+exit
+pacman -S ghostty<\n>
+sudo pacman -S ghostty<\n>
+ls
+nvim $XDG_CONFIG_HOME/ghostty/config
+nvim .config/ghostty/config
+sudo pacman -S nerdfont
+sudo pacman -S nerd font
+sudo pacman -Ss nerd font
+sudo pacman -S ttf-recursive-mono
+sudo pacman -S ttf-recursive-nerd
+nvim .config/ghostty/config
+q
+exit
+ls
+nvim
+config nu
+$env.EDITOR
+$env.EDITOR=nvim
+$env.EDITOR=nvim nu
+$env.EDITOR=nvim config nu
+$env.EDITOR = nvim config nu
+config nu
+nvim $env.config
+config nu
+nvim $nu.config-path
+source $nu.config-path
+nvim $nu.config-path
+sudo pacman -S steam
+pacman -S prismlauncher
+sudo pacman -S prismlauncher
+bash
+ls
+cd .wine
+ls
+cd drive_c/
+cd windows/
+ls
+cd Fonts/
+ls
+~
+nvim tmp.txt
+wine regedit tmp.txt
+winecfg
+nvim
+regedit
+nvim chs.reg
+wine regedit ./chs.reg
+nvim chs.reg
+wine regedit ./chs.reg
+pacman -Ss moegirl
+dddddddddddddddddddd pacman -S 
+config nu
+sps
+sps fcitx5-pinyin-moegirl
+spss claude
+paru -Ss claude code
+dd if="RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG"
+mount
+umount /dev/sda4
+lsblk
+dd if="RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG" of="/dev/sda1" status=progress conv=fsync
+paru -S claude-code
+ls
+Dev
+ls
+z dev
+sps zoxide
+zoxide
+zoxide init
+zoxide init nu
+zoxide init nushell
+zoxide init nushell | save -f ~/.zoxide.nu
+nvim $nu.config-path
+ls
+z
+z dev
+ls
+Dev
+z Dev
+ls
+cargo new learngl
+cd learngl/
+ls
+cargo run
+nvim .
+nvim
+pacman -S rust
+sudo pacman -S rustup
+rust
+sudo pacman -S rustup
+rustup default
+rustup 
+rustup doc --book
+rustup default stable
+rustup
+rustup toolchain
+rustup toolchain install 
+rustup 
+rustup doc --book
+rustup show
+rustup show$ rustup component add rust-src<\n>
+$ rustup component add rust-src<\n>
+rustup component
+rustup component list
+rustup component
+rustup component add rust-analyzer
+nvim
+rustup component add rust-src
+rust-ana
+nvim
+nvim 
+rust
+rustc
+cargo
+ls
+nvim
+code .
+cargo add gl
+sudo dd if="RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG" of="/dev/sda1" status=progress conv=fsync
+pacman -Ss qq
+paru -S linuxqq
+ls
+lsblk
+mount /dev/sda1 /mnt
+sudo mount /dev/sda1 /mnt
+lsblk
+ls
+lsblk
+ls
+cargo install wasm-pack
+sps node
+sps nodejs
+npm
+sps npm
+npm
+sps pnpm
+pnpm
+cd ..
+cargo new --lib hello-wasm
+cd hello-wasm/
+rust-analyzer
+nvim .
+path
+PATH
+ls
+code .
+ls
+cargo add wasm_bindgen
+wasm-pack
+pacman -S fd
+sps fd
+fd ftbessentials
+~
+fd ftbessentials
+fd -h
+fd -H ftbessen
+nvim .local/share/PrismLauncher/instances/All the Mods 9 - ATM9/minecraft/defaultconfigs/ftbessentials-server.snbt
+nvim ".local/share/PrismLauncher/instances/All the Mods 9 - ATM9/minecraft/defaultconfigs/ftbessentials-server.snbt"
+nvim ".local/share/PrismLauncher/instances/All the Mods 9 - ATM9/minecraft/saves/New World/serverconfig/ftbessentials-server.snbt"
+nvim ".local/share/PrismLauncher/instances/All the Mods 9 - ATM9/minecraft/saves/New World/serverconfig/ftbessentials.snbt"
+paru -S kd-bin
+sudo dd if="RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG" of="/dev/sdb" status=progress conv=fsync
+lsblk
+sps rufus
+spss rufus
+spss ddrescue
+sps ddrescue
+sudo ddrescue RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG /dev/sdb /home/user/ddrescue.log
+sudo sudo ddrescue RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG /dev/sdb /home/user/ddrescue.log
+ddrescue -h
+sudo ddrescue --force --no-scrape "RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG" "/dev/sdb" rescue.map
+ls
+kd
+kd help
+kd -h
+kd --json help
+kd --json s | open
+kd --json s | cat
+kd --json s | display
+kd --json s | to json
+kd --json s | to html 
+kd --json s | to md 
+kd --json s | to nuon 
+kd --json s | from
+kd --json s | from json
+kd --json help | from json
+kd --json help | from json | to html
+kd --json help | from json | to text 
+kd --json help | from json | to msgpack 
+kd --json help | from json | to msgpackz 
+kd --json help | from json | to yaml 
+kd --json help | from json | to xml 
+kd --json help | from json | to xml | nvim
+kd --json help | from json | to yaml  | nvim
+ls
+rm a.yaml
+kd --json help | from json | to json   | nvim
+kd --json help | from json | to md    | nvim
+kd --json help | from json | to toml 
+kd
+kd fu
+kd fuck
+kd
+kd rm
+kd remove
+rime
+spss rime
+spss fcitx rime
+sps fcitx5-rime
+sudo ddrescue --force --no-scrape "RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG" "/dev/sdb" rescue.map
+sps unrar
+sps blender
+nu
+ssh
+sshd
+ssh
+ip
+ip addr
+lsblk
+ls
+spss kpartition
+spss kde partition
+sps partitionmanager
+ssh 192.168.100.45
+ssh root@192.168.100.45
+ssh root@192.168.100.6
+ssh root@192.168.100.40
+nmap
+sps nmap
+nmap
+nmap 192.168.1.1
+nmap 192.168.0.1
+nmap 127.0.0.1
+ssh 192.168.1.1
+ssh root@192.168.1.1
+ls
+su
+cat /etc/passwd
+exit
+fastfetch | lolcat
+kd
+vigilance
+kd vigilance
+kd
+kd -t she gestures with her finger to the tact of each syllable
+kd tact
+kd mockery
+kd rust
+kd ruse
+kd presumptuous
+kd rumours
+fd catch up
+kd catch up
+fd -t I got so caught up in all of those stupid rumours.
+kd -t I got so caught up in all of those stupid rumours.
+kd beckon
+kd prank
+kd protest
+kd testify
+kd hinge on
+kd sake of
+kd for the sake of
+clash-verge 
+lsblk
+mount /dev/sda3 /mnt
+sudo mount /dev/sda3 /mnt
+ntfsfix
+ntfsfix -d /dev/sda3
+sudo ntfsfix -d /dev/sda3
+lsblk
+cd /mnt
+ls
+cd /run/media/
+ls
+fd -H Theme-Original
+sps racket
+lua
+z
+ls
+cd dev
+z Dev
+ls
+mkdir luat
+cd luat/
+ls
+nvim test.lua
+aria2c
+sps aria2
+aria2c magnet:?xt=urn:btih:C0911A339DD86AFC8C1A7AAE816480B5B551D700&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Rain%20World%20%5BL%5D%20%5BENG%20%2B%20RUS%20%2B%207%5D%20(2017%2C%20Arcade)%20(1.11.3%20%2B%202%20DLC)%20%5BGOG%5D
+aria2c "magnet:?xt=urn:btih:C0911A339DD86AFC8C1A7AAE816480B5B551D700&tr=http%3A%2F%2Fbt4.t-ru.org%2Fann%3Fmagnet&dn=%5BDL%5D%20Rain%20World%20%5BL%5D%20%5BENG%20%2B%20RUS%20%2B%207%5D%20(2017%2C%20Arcade)%20(1.11.3%20%2B%202%20DLC)%20%5BGOG%5D"
+sps motrix
+spss motrix
+paru -Ss motrix
+paru -S motrix-bin
+spss qbit
+sps qbittorrent
+paru -S motrix-bin
+sps vlc
+sps vlc-plugin-x265
+sps vlc-plugin-x264
+sps vlc-plugin-extra
+sps vlc-plugins-extra
+sps vlc-plugins-all
+sudo clash-verge 
+spss nvidia
+exit
+su
+systemctl start ly-session
+systemctl start ly
+systemctl start sddm
+ls
+systemctl start sddm
+reboot
+kscreen-doctor -o
+fastfetch | lolcat
+kscreen-doctor -o
+pacman -Syu
+sudo pacman -Syu
+kscreen-console 
+kscreen-doctor 
+pacman -Rsc nvidia
+sudo pacman -Rsc nvidia
+systemctl start sddm
+sudo pacman -S nvidia
+lspci -k -d ::03xx
+pacman -R nvidia
+sudo pacman -R nvidia
+sudo pacman -S dkms
+pacman -S nvidia
+sudo pacman -S nvidia-open
+ls
+systemctl start sddm
+systemctl start ly
+sddm
+startsddm
+start
+reboot
+ls
+fastfetch
+ls
+nvim
+z dev
+ls
+uv new 
+sps uv
+uv init python-test
+cd python-test/
+ls
+python main.py
+uv run
+uv run main
+uv run main.py
+nvim main.py
+ls
+cd ..
+ls
+code neoblog/
+sps zed
+pnpm
+zed
+pnpm install
+ls
+cargo run
+vite
+pnpm run vite
+pnpm dev
+pacman -Ss blender
+spr
+sudo pacman -R blender
+adb
+sps adb
+spss adb
+sps android-tools
+adb
+adb devices
+sps android-udev
+adb devices
+adb kill-server
+adb start-server
+adb devices
+paru -S qtscrcpy
+paru -S qtscrcpy-bin
+sps scrcpy
+paru -S olympus
+kd hinge on
+kd bend
+kd -t The world bending 
+kd -t The world bending itself to the will of some worthless gnat is a preposterous idea.
+kd commotion
+kd contort
+kd hastily
+kd nuts
+kd stomp
+kd bewilderment
+kd The classmates who were caught up in a laughing fit just a moment ago are now watching her in silent bewilderment
+kd -t The classmates who were caught up in a laughing fit just a moment ago are now watching her in silent bewilderment
+kd leper
+kd jolt away
+ntfsfix -d /dev/sda3
+sudo ntfsfix -d /dev/sda3
+sudo ntfsfix -d /dev/sda1
+cargo init
+cargo add pollster glam wgpu anyhow
+ls -a
+ls -la
+rm lib/librt.so.1
+sudo ntfsfix -d /dev/sda1
+help
+:table
+dj
+ffmpeg 
+ffmpeg -i 'Cowboy Bebop 01 [BD 1448x1080 HEVC-10bit AC3 ASSx2].mkv' -vf ass=`Cowboy Bebop 01.ass` -y dest.mp4
+ffmpeg -i 'Cowboy Bebop 01 [BD 1448x1080 HEVC-10bit AC3 ASSx2].mkv' -vf ass=`Cowboy Bebop 01.ass` -y dest.mkv
+ping baidu.com
+http
+curl
+curl --help
+curl
+spss dhcp
+sps dhcpcd
+ping baidu.com
+sudo nvim /etc/hosts
+dhcpcd
+ping baidu.com
+nmap 
+nmap 127.0.0.1
+fuck
+ping baidu.com
+ping 8.8.8.8
+ping 114.114.114.114
+ip
+ip addr
+ifconfigcat /
+servicemenuinstaller
+sudo nvim /etc/resolv.conf
+lsblk
+dd if="RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG" of="/dev/sdb" status=progress conv=fsync
+ddrescue -h
+sudo dd if="RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG" of="/dev/sdb" status=progress conv=fsync
+lsblk
+ddressudo ddrescue --force --no-scrape "RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG" "/dev/sdb" rescue.map
+sudo ddrescue --force --no-scrape "RG35XXPRO-V1.0.2-BASE-20250708-MOD-v3.7.0.IMG" "/dev/sdb" rescue.map
+lsblk
+ls
+dhcpcd
+spss dhcp
+sps dhcpcd
+dhcpcd
+sudo dhcpcd
+ping baidu.com
+sudo dhcpcd
+btm
+sudo btm
+sudo dhcpcd
+sudo dhcpcdping 
+ping baidu.com
+ssh
+ping 114.114.114.114
+ping google.com
+ping bilibili.com
+olympus\
+protoc 
+proton
+vpatch.exe
+runvpatch.exe
+wine vpatch.exe
+sudo wine vpatch.exe
+spss java
+spss java8
+spss jdk8
+sps jdk8-openjdk
+z ~
+ls
+cd dev
+Dev
+cd Dev
+ls
+lsblk
+dd if="RG35XXPRO-V1.0.1-EN16GB-250520.IMG" of="/dev/sdb" status=progress conv=fsync
+sudo dd if="RG35XXPRO-V1.0.1-EN16GB-250520.IMG" of="/dev/sdb" status=progress conv=fsync
+ks
+ls
+cd dev
+z dev
+ks
+ls
+z web
+cd ..
+cd webgpu-web/
+ls
+zeditor .
+zeditor
+code .
+pnpm dev
+pnpm install
+ls
+z dev
+ls
+rm -rf webgpu-web/
+ls
+vite
+pnpm create vite
+ls
+cd webgpu-learn/
+ls
+code .
+ls
+spss firefox
+sps firefox-nightly-zh-cn
+sudo pacman -Syu
+z
+spss celemod
+paru -Ss celemod
+sps devtools
+cd Desktop/
+ls
+cele-mod
+./cele-mod
+sps libsciter
+sps sciter
+spss sciter
+paru -Ss sciter
+kd peripherals
+kd bezoar
+ssh root@192.168.1.1
+ssh root@192.168.20.118
+ssh root@192.168.20.118
+z dev
+ls
+cd webgpu-learn/
+ls
+code .
+pnpm install tailwindcss @tailwindcss/cli
+spss chrom
+spss edge
+spss chromium
+sps chromium
+spss google 
+spss google chrome
+paru -Ss edge
+paru -Ss edge microsoft
+paru -S microsoft-edge-dev-bin
+ntfsfix -d /dev/sda1
+sudo ntfsfix -d /dev/sda1
+sudo pacman -Syu
+nmtui
+sudo pacman -Syu
+reboot
+ping bilibili.com
+spss open office
+spss office
+sps onlyoffice-bin
+spss zulu
+spss jdk
+spss jdk25
+paru -Ss zulu
+sps intellij-idea-community-edition
+./gradlew
+sh ./gradlew
+chmod +x ./gradlew
+./gradlew
+git init; git commit --message "initialized repository"
+git config --global user.email breakingleadqwq@gmail.com
+git config --global user.name BreakingLead
+git add .
+git commit -m "init"
+chmod +x ./gradlew
+./gradlew
+load-env { http_proxy: "http://127.0.0.1:7897", https_proxy: "http://127.0.0.1:7897" }
+./gradlew
+load-env { http_proxy: "http://127.0.0.1:7897", https_proxy: "http://127.0.0.1:7897" }
+./gradlew
+load-env { http_proxy: "http://127.0.0.1:7897", https_proxy: "http://127.0.0.1:7897" }
+z 1710
+./gradlew
+./gradlew
+./gradlew build/
+./gradlew build
+code .
+sps gimp
+spss telegram
+sps telegram-desktop
+code .
+ls
+cd ezraytracer/
+code .
+zig .
+zeditor .
+spss claude
+curl -fsSL https://claude.ai/install.sh | bash
+sudo pacman -Syu
+sudo pacman -Syyu
+sudo pacman -Syu
+ping bilibili.com
+lynx
+w3c
+sps w3c
+sudo pacman -Syu
+sps lynx
+lynx
+sudo pacman -Syu
+sudo vim /etc/pacman.conf
+sudo vim /etc/pacman.d/mirrorlist
+sudo pacman -Syu
+lynx www.bilibili.com
+lynx www.archlinux.org
+lynx
+lynx -h
+sl
+ls
+pa
+fuck
+cata
+kd fuck
+kd god
+kd wife
+kd pussy
+kd va
+kd emacs
+kd vun
+kd vim
+kd slang
+kd       disco
+kd fjfjf
+kd asdf
+kd qwer
+kd qwerty
+sudo pacman -Syu
+sudo systemctl enable --now ly@tty1.service
+linuxqq
+sudo linuxqq
+linuxqq
+spss linuxqq
+spss qq
+paru -Ss linuxqq
+paru -Su linuxqq
+systemctl shutdown
+ping bilibili.com
+paru -Ss wechat
+paru -S carapace-bin
+config env
+config nu
+nvim
+paru -Ss
+paru -Ss wechat
+paru -S  wechat
+sps emacs
+ls
+nvim
+ls
+cd ..
+ls
+mv _2026py/ _2026_data_plot
+ls
+cd _2026_data_plot/
+uv init
+cd ..
+mv _2026_data_plot/ data_plot_2025
+mv data_plot_2025/ data_plot
+cd data_plot/
+ls
+uv init
+ls
+nvim main.py 
+code .
+python3 plot_rheo.py --file 数据/RheoExport0.csv
+uv add pandas matplotlib
+.venv/bin/python -m pip list --disable-pip-version-check
+.venv/bin/python plot_rheo.py --file 数据/RheoExport0.csv
+python main.py
+uv run main.py
+nvim wechat.sh
+wechat -h
+ls -l figures
+ipy
+spss ipython
+sps ipython
+spss pandas
+sps python-pandas
+ipython
+fastfetch 
+sps virtualbox
+/sbin/vboxconfig
+sudo /sbin/vboxconfig
+sudo vboxconfig
+sps virtualbox-host-modules-arch包
+sps virtualbox-host-modules-arch
+sudo pacman -Syu
+sudo modprobe vboxdrv
+sps virtualbox-host-modules-arch
+modprobe vboxdrv
+sudo modprobe vboxdrv
+sps virtualbox-host-modules-arch
+uv run main.py
+overlay use /home/lead/Dev/data_plot/.venv/bin/activate.nu
+uv run main.py
+ipython 
+spss opam
+sps opam
+utop
+sps utop
+ocaml
+opam install ocaml-lsp-server utop odoc
+opam init -y
+opam
+utop
+opam install ocaml-lsp-server utop odoc
+spss glfw
+sps gl
+spss opengl
+z dev
+ls
+cd learngl/
+ls
+rm -rf *
+ls
+spss sdl3
+cmake
+sps cmake
+sps clangd
+sps clang
+l
+ls
+code .
+cmake
+cmake --build
+cmake -S .
+cmake -S . --build
+cmake -S . -B
+cmake -S . -B build/
+cmake -h
+/home/lead/Dev/learngl/build/learngl
+spss glad
+sps glad
+/home/lead/Dev/learngl/build/learngl
+sps libdecor
+/home/lead/Dev/learngl/build/learngl
+sps gtk
+sps gtk3
+/home/lead/Dev/learngl/build/learngl
+vite
+cd ..
+ls
+cd webgpulearn/
+ls
+cd ..
+cd webgpu-learn/
+ls
+pnpm dev
+code .
+cd ..
+ls
+rm -rf webgpu-learn/
+rm -rf webgpulearn/
+pnpm create vite
+ls
+cd webgpulearn/
+nvim
+code .
+pnpm add -D @webgpu/types
+pnpm add --save-dev eslint
+sps virtualbox-guest-iso
+dust.
+dust
+sps dust
+dust /
+dust / -h
+dust -x /
+sps feh
+kd oblivious
+sps dotnet
+spss dotnet
+dotnet 
+dotnet help
+code EdgeDectection1217/
+pico8
+paru -Ss pico8
+curl -fsSL https://install.danklinux.com | sh
+paru -Ss pico8
+sps obs
+spss obs
+sps obs-studio
+paru -Ss picotron
+paru -S picotron
+sps zig
+z dev
+ls
+mkdir uncategorized
+mv * uncategorized/
+ls
+cd uncategorized/
+ls
+cd ..
+ls
+dust
+rm -rf uncategorized/EdgeDectection1217/
+ls
+dust 
+cd uncategorized/
+ls
+cd ..
+mkdir zig
+cd zig
+mkdir hw
+cd hw
+zig init
+zig build
+zig build -h
+ls
+zig run
+zig run -h
+zig build run
+ls
+zig build test
+zig run
+zig run -h
+man zig
+sps man
+zig 
+man zig
+man ls
+zig sed
+man sed
+sudo pacman -S protonup-qt
+ls
+nvim
+sps zls 
+zls
+zls --help
+hx
+helix
+sps helix
+hx
+ghostty 
+ghostty -j
+ghostty -h
+ghostty --help
+ghostty +list-themes
+ls
+fastfetch 
+exit
+helix
+ls
+cd ..
+..
+ls
+mkdir python
+cd python/
+mkdir assignment_wgbt
+cd assignment_wgbt/
+ls
+hx 
+git clone https://github.com/QINQINKONG/PyWBGT
+git clone https://github.com/QINQINKONG/PyWBGT --depth=1
+ls
+git clone https://github.com/kwodzicki/pywbgt
+git clone https://github.com/kwodzicki/pywbgt --depth=1
+z zig
+ls
+z hv
+hw
+z hw
+ls
+ls
+cd pywbgt/
+ls
+code .
+spss openml
+spss openmp
+sps openmp
+pip install ./
+pip
+sps pip
+spss pip
+uv pip
+python -m pip
+pip
+spss pip
+spss metpy
+uv venv
+paru -S v2raya
+v2ray
+v2ray run
+v2raya
+uv add metpy
+sudo v2raya
+uv pip install ./
+uv run test.py
+python3 -m pip
+python3 -m build
+uv build
+uv help
+curl -fsSL https://install.danklinux.com | sh
+ls
+curl -fsSL https://install.danklinux.com | sh
+load-env { http_proxy: "http://127.0.0.1:7897", https_proxy: "http://127.0.0.1:7897" }
+curl -fsSL https://install.danklinux.com | sh
+ls
+helix README.md 
+ls
+nvim
+curl -fsSL https://install.danklinux.com | sh
+curl -fsSL https://install.danklinux.com
+spss curl -fsSL https://install.danklinux.com | sh
+spss dank
+curl -fsSL https://install.danklinux.com | sh
+load-env { http_proxy: "http://127.0.0.1:7897", https_proxy: "http://127.0.0.1:7897" }
+curl -fsSL https://install.danklinux.com | sh
+load-env
+load-env -h
+load-env {uwu: kd}
+$env.uwu
+curl -fsSL https://install.danklinux.com | sh
+helix
+ls
+sudo pacman -Syu niri xwayland-satellite xdg-desktop-portal-gnome xdg-desktop-portal-gtk alacritty
+man socket
+paru -S dms-shell-bin matugen wl-clipboard cliphist cava qt6-multimedia-ffmpeg
+systemctl --user add-wants niri.service dms
+utop
+opam
+opam install ocaml-lsp-server utop odoc
+utop
+opam
+opam env
+path
+std
+use std
+std
+std -h
+std path
+use -h 
+use std path
+use std 'path add'
+path add
+std path add
+std path add -hj
+std path add -h
+config nu
+config env
+help config env
+config nu
+$env.config
+$env.config | explore 
+help commands 
+help 
+help ks
+help ls
+help
+help commands
+help commands | explore 
+opam env
+config nu
+source $nu.config-path
+ls
+utop
+opam env -h
+opam env --help
+opam env --sexp
+opam env --sexp | explore
+opam env --sexp | from
+opam env --sexp | into
+opam env --sexp | from
+opam env --sexp
+config nu
+paru -S dms-shell-bin
+opam env --shell=powershell
+# Source - https://stackoverflow.com/a<\n># Posted by Tyarel, modified by community. See post 'Timeline' for change history<\n># Retrieved 2026-01-05, License - CC BY-SA 4.0<\n><\n>opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -rd
+# Source - https://stackoverflow.com/<\n># Posted by Tyarel, modified by community. See post 'Timeline' for change history<\n># Retrieved 2026-01-05, License - CC BY-SA 4.0<\n><\n>opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -rd
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -rd 
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -h
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -r
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -rd
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -d
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -rd
+opam env --shell=powershell | parse "$env:{key} = '{val}'"
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -rd
+transpose
+transpose -h
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -rd
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose 
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -r
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -rd
+opam env --shell=powershell | parse "$env:{key} = '{val}'" | transpose -rd |load-env
+utop
+config nu
+utop
+ls
+cd ../..
+ls
+mkdir ocaml
+cd ocaml/
+ls
+opam install ocaml-lsp-server ocamlformat
+dune
+dune init -h
+dune init proj hello
+cd hello/
+zed .
+zeditor .
+dune build
+dune exec hello
+dune exec
+dune exec hello
+dune build -w
+dune exec hello -w
+opam update
+opam upgrade
+opam install sexplib
+dune exec hello
+sps ghcup
+spss haskell
+spss haskell | explore
+spss haskell | less
+sps ghc
+sps hls
+sps haskell-language-server 
+curl --proto '=https' --tlsv1.2 -sSf https://get-ghcup.haskell.org | sh
+load-env load-env { http_proxy: "http://127.0.0.1:7897", https_proxy: "http://127.0.0.1:7897" }
+curl --proto '=https' --tlsv1.2 -sSf https://get-ghcup.haskell.org | sh
+spr 
+sudo pacman -Rc ghc
+sudo pacman -Rsc ghc
+sudo pacman -Rsc ghc-libs 
+curl --proto '=https' --tlsv1.2 -sSf https://get-ghcup.haskell.org | sh
+ghci
+bat /home/lead/.ghcup/env
+config nu
+source $nu.config-path
+ghc
+ghci
+sps elan
+spss elan
+spss lean
+cd ../..
+ls
+mkdir lean
+cd lean/
+mkdir leanhello
+cd leanhello/
+code 
+code  .
+sps elan-lean
+elan
+elan self
+elan self update
+elan show
+elan default
+elan default -h
+elan default stable
+elan
+elan run
+elan show
+sudo pacman -R lean
+sudo pacman -R elan
+sudo pacman -R elan-lean 
+curl https://elan.lean-lang.org/elan-init.sh -sSf | sh
+elan
+bat
+bat ~/.elan/env
+config nu
+source $nu.config-path
+ls
+elan
+elan default stable
+elan toolchain
+elan toolchain list
+elan toolchain install
+elan toolchain install -h
+elan toolchain install stable
+elan
+elan override
+elan
+elan show
+elan toolchain list
+elan toolchain 
+code .
+lake
+lake exe
+lake exe  leanhello
+lake exe -h
+lake exe cache
+lake exe
+lake help
+lean build
+lean build all
+help
+niri
+dev
+systemctl --user add-wants niri.service dms
+exit
+niri
+exit
+clash-verge
+sudo pacman -Syu
+reboot
+ls
+clash-verge
+sps qt
+sps qt6-base 
+sps qt6
+clash-verge
+sudo clash-verge
+paru -Ss clash
+sps clashtui
+clashtui
+clash
+find
+/usr/bin/clash-verge-service-install
+nvim /usr/bin/clash-verge-service-install
+sudo nvim /usr/bin/clash-verge-service-install
+clash
+/usr/bin/clash-meta
+zl
+config nu
+zl
+source $nu.config-path
+zl
+zellij
+sps zellij
+ls
+exit
+zl
+zl -h
+zl a 
+ls
+clash
+clashtui
+/usr/bin/clash-meta
+ls
+/usr/bin/clash-verge
+sudo /usr/bin/clash-verge
+spss clash
+sps clash
+fd mojie
+fd -H mojie
+where clash-verge
+whereis clash-verge
+mihomo
+mihomo -h
+man mihomo
+fzf
+sps fzf
+fzf
+fzf -h
+rg
+rg hs
+rg haskell
+rg -h
+ag
+rg
+rg -h
+man rg
+grep
+grep su
+grep haskell
+ls
+ls | grep chs
+awk
+man awk
+mihomo
+mihomo -h
+fzf
+cd .config/
+ls
+ls | find
+ls | find s
+ls | find clash
+find -h
+find -h | explore 
+ls | find clash
+cd io.github.clash-verge-rev.clash-verge-rev/
+ls
+cd ..
+clash-verge -h
+clash-verge --help
+spss clash
+sps yacd-meta
+yacd
+yacd-meta
+/usr/bin/yacc
+man pacman
+exit
+sudo pacman -Q yacd
+sudo pacman -Qs yacd
+kd transaction
+yacd
+whereis yacd
+sps yacd
+/
+la
+ls
+cd /etc/pacman.d/
+ls
+dust .
+tree
+ls --tree
+ls -t
+ls -h
+ls -d
+ls **/*
+sudo ls **/*
+~
+ls
+utop
+top
+htop
+btm
+sudo btm
+clash-verge
+sudo btm
+$XDG_CONFIG_HOME
+nvim ~/.config/clashtui/config.yaml 
+cd /
+fd clash verge
+fd clash
+clash-verge-rev
+spss clash
+spr clash-verge-rev 
+spr yacd-meta clashtui
+mihomo -h
+fzf
+~
+.local/share/io.github.clash-verge-rev.clash-verge-rev/config.yaml
+nvim .local/share/io.github.clash-verge-rev.clash-verge-rev/config.yaml
+nvim .local/share/io.github.clash-verge-rev.clash-verge-rev/profiles.yaml 
+ls
+nvim .local/share/io.github.clash-verge-rev.clash-verge-rev/
+ls
+sps clash-verge-rev 
+spr clash-verge-rev 
+spr clash
+nvim .local/share/io.github.clash-verge-rev.clash-verge-rev/config.yaml 
+nvim .local/share/io.github.clash-verge-rev.clash-verge-rev/verge.yaml 
+nvim .local/share/io.github.clash-verge-rev.clash-verge-rev/
+http
+http get dm1lc3M6Ly9leUoySWpvaU1pSXNJbkJ6SWpvaVhIVTFNalk1WEhVMFpqVTVYSFUyWkRReFhIVTVNV05tWEhWbVpqRmhNVGN3SUVkQ0lpd2lZV1JrSWpvaWNHeGhibUl1Ylc5cVkyNHVZMjl0SWl3aWNHOXlkQ0k2SWpFMk5qRTNJaXdpYVdRaU9pSXlOalEwTW1JeVlpMHdZVGxtTFRRMU1EUXRPRE0xWXkwNU1qWmtZMlZtTXpVM01UQWlMQ0poYVdRaU9pSXdJaXdpYm1WMElqb2lkM01pTENKMGVYQmxJam9pYm05dVpTSXNJbWh2YzNRaU9pSmxORGN3WTJRNVkyTXlPVFl3WVRFMlpEYzNPREEzT0dSa05qWXhZalprTlM1dGIySm5jMnhpTG5SaVkyRmphR1V1WTI5dElpd2ljR0YwYUNJNklsd3ZJaXdpZEd4eklqb2lJbjA9DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVMU9UVTNYSFU1T1RFd1hIVTFNak13WEhVMk56Rm1YSFZtWmpGaFhIVTVOVGRtWEhVMk56Rm1YSFUyTnpBNVhIVTJOVFE0SWl3aVlXUmtJam9pY0d4aGJtSXViVzlxWTI0dVkyOXRJaXdpY0c5eWRDSTZJakUyTmpFM0lpd2lhV1FpT2lJeU5qUTBNbUl5WWkwd1lUbG1MVFExTURRdE9ETTFZeTA1TWpaa1kyVm1NelUzTVRBaUxDSmhhV1FpT2lJd0lpd2libVYwSWpvaWQzTWlMQ0owZVhCbElqb2libTl1WlNJc0ltaHZjM1FpT2lKbE5EY3dZMlE1WTJNeU9UWXdZVEUyWkRjM09EQTNPR1JrTmpZeFlqWmtOUzV0YjJKbmMyeGlMblJpWTJGamFHVXVZMjl0SWl3aWNHRjBhQ0k2SWx3dklpd2lkR3h6SWpvaUluMD0NCnZtZXNzOi8vZXlKMklqb2lNaUlzSW5Ceklqb2lYSFU0Wm1NM1hIVTJaV1UwWEhVMk16ZzVNVFJjZFRZM05qRmNkVGRsWW1aY2RUaGtaV1lpTENKaFpHUWlPaUp3YkdGdVlpNXRiMnBqYmk1amIyMGlMQ0p3YjNKMElqb2lNVFkyTVRjaUxDSnBaQ0k2SWpJMk5EUXlZakppTFRCaE9XWXRORFV3TkMwNE16VmpMVGt5Tm1SalpXWXpOVGN4TUNJc0ltRnBaQ0k2SWpBaUxDSnVaWFFpT2lKM2N5SXNJblI1Y0dVaU9pSnViMjVsSWl3aWFHOXpkQ0k2SW1VME56QmpaRGxqWXpJNU5qQmhNVFprTnpjNE1EYzRaR1EyTmpGaU5tUTFMbTF2WW1kemJHSXVkR0pqWVdOb1pTNWpiMjBpTENKd1lYUm9Jam9pWEM4aUxDSjBiSE1pT2lJaWZRPT0NCnZtZXNzOi8vZXlKMklqb2lNaUlzSW5Ceklqb2lYSFUyTldVMVhIVTJOekpqTFZ4MU5HWXhPRngxTlRNeE5pSXNJbUZrWkNJNkluQnNZVzVpTG0xdmFtTnVMbU52YlNJc0luQnZjblFpT2lJeE5qWXhOeUlzSW1sa0lqb2lNalkwTkRKaU1tSXRNR0U1WmkwME5UQTBMVGd6TldNdE9USTJaR05sWmpNMU56RXdJaXdpWVdsa0lqb2lNQ0lzSW01bGRDSTZJbmR6SWl3aWRIbHdaU0k2SW01dmJtVWlMQ0pvYjNOMElqb2laVFEzTUdOa09XTmpNamsyTUdFeE5tUTNOemd3Tnpoa1pEWTJNV0kyWkRVdWJXOWlaM05zWWk1MFltTmhZMmhsTG1OdmJTSXNJbkJoZEdnaU9pSmNMeUlzSW5Sc2N5STZJaUo5DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVMk5XVTFYSFUyTnpKakxWeDFOR1l4T0Z4MU5UTXhOaklpTENKaFpHUWlPaUp0TG1OdWJXcHBiaTV1WlhRaUxDSndiM0owSWpvaU1UWTJNVGNpTENKcFpDSTZJakkyTkRReVlqSmlMVEJoT1dZdE5EVXdOQzA0TXpWakxUa3lObVJqWldZek5UY3hNQ0lzSW1GcFpDSTZJakFpTENKdVpYUWlPaUozY3lJc0luUjVjR1VpT2lKdWIyNWxJaXdpYUc5emRDSTZJbVUwTnpCalpEbGpZekk1TmpCaE1UWmtOemM0TURjNFpHUTJOakZpTm1RMUxtMXZZbWR6YkdJdWRHSmpZV05vWlM1amIyMGlMQ0p3WVhSb0lqb2lYQzhpTENKMGJITWlPaUlpZlE9PQ0Kdm1lc3M6Ly9leUoySWpvaU1pSXNJbkJ6SWpvaVhIVTJOV1UxWEhVMk56SmpMVngxTkdZeE9GeDFOVE14TmpNaUxDSmhaR1FpT2lKMExtTnViV3BqYmk1amVXOTFJaXdpY0c5eWRDSTZJakUyTmpFM0lpd2lhV1FpT2lJeU5qUTBNbUl5WWkwd1lUbG1MVFExTURRdE9ETTFZeTA1TWpaa1kyVm1NelUzTVRBaUxDSmhhV1FpT2lJd0lpd2libVYwSWpvaWQzTWlMQ0owZVhCbElqb2libTl1WlNJc0ltaHZjM1FpT2lKbE5EY3dZMlE1WTJNeU9UWXdZVEUyWkRjM09EQTNPR1JrTmpZeFlqWmtOUzV0YjJKbmMyeGlMblJpWTJGamFHVXVZMjl0SWl3aWNHRjBhQ0k2SWx3dklpd2lkR3h6SWpvaUluMD0NCnZtZXNzOi8vZXlKMklqb2lNaUlzSW5Ceklqb2lYSFUyTldJd1hIVTFNbUV3WEhVMU56WXhMVngxTkdZeE9GeDFOVE14TmkxSFpXMXBibWt0UjFCVUlpd2lZV1JrSWpvaWNHeGhibUl1Ylc5cVkyNHVZMjl0SWl3aWNHOXlkQ0k2SWpFMk5qRTRJaXdpYVdRaU9pSXlOalEwTW1JeVlpMHdZVGxtTFRRMU1EUXRPRE0xWXkwNU1qWmtZMlZtTXpVM01UQWlMQ0poYVdRaU9pSXdJaXdpYm1WMElqb2lkM01pTENKMGVYQmxJam9pYm05dVpTSXNJbWh2YzNRaU9pSmxORGN3WTJRNVkyTXlPVFl3WVRFMlpEYzNPREEzT0dSa05qWXhZalprTlM1dGIySm5jMnhpTG5SaVkyRmphR1V1WTI5dElpd2ljR0YwYUNJNklsd3ZJaXdpZEd4eklqb2lJbjA9DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVMk5XSXdYSFUxTW1Fd1hIVTFOell4TFZ4MU5HWXhPRngxTlRNeE5qSXRSMlZ0YVc1cExVZFFWQ0lzSW1Ga1pDSTZJbTB1WTI1dGFtbHVMbTVsZENJc0luQnZjblFpT2lJeE5qWXhPQ0lzSW1sa0lqb2lNalkwTkRKaU1tSXRNR0U1WmkwME5UQTBMVGd6TldNdE9USTJaR05sWmpNMU56RXdJaXdpWVdsa0lqb2lNQ0lzSW01bGRDSTZJbmR6SWl3aWRIbHdaU0k2SW01dmJtVWlMQ0pvYjNOMElqb2laVFEzTUdOa09XTmpNamsyTUdFeE5tUTNOemd3Tnpoa1pEWTJNV0kyWkRVdWJXOWlaM05zWWk1MFltTmhZMmhsTG1OdmJTSXNJbkJoZEdnaU9pSmNMeUlzSW5Sc2N5STZJaUo5DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVMk5XSXdYSFUxTW1Fd1hIVTFOell4TFZ4MU5HWXhPRngxTlRNeE5qTXRSMlZ0YVc1cElpd2lZV1JrSWpvaWRDNWpibTFxWTI0dVkzbHZkU0lzSW5CdmNuUWlPaUl4TmpZeE9DSXNJbWxrSWpvaU1qWTBOREppTW1JdE1HRTVaaTAwTlRBMExUZ3pOV010T1RJMlpHTmxaak0xTnpFd0lpd2lZV2xrSWpvaU1DSXNJbTVsZENJNkluZHpJaXdpZEhsd1pTSTZJbTV2Ym1VaUxDSm9iM04wSWpvaVpUUTNNR05rT1dOak1qazJNR0V4Tm1RM056Z3dOemhrWkRZMk1XSTJaRFV1Ylc5aVozTnNZaTUwWW1OaFkyaGxMbU52YlNJc0luQmhkR2dpT2lKY0x5SXNJblJzY3lJNklpSjkNCnZtZXNzOi8vZXlKMklqb2lNaUlzSW5Ceklqb2lYSFU1T1RrNVhIVTJaVEptTFZ4MU5HWXhPRngxTlRNeE5pMUhaVzFwYm1raUxDSmhaR1FpT2lKd2JHRnVZaTV0YjJwamJpNWpiMjBpTENKd2IzSjBJam9pTVRZMk16SWlMQ0pwWkNJNklqSTJORFF5WWpKaUxUQmhPV1l0TkRVd05DMDRNelZqTFRreU5tUmpaV1l6TlRjeE1DSXNJbUZwWkNJNklqQWlMQ0p1WlhRaU9pSjNjeUlzSW5SNWNHVWlPaUp1YjI1bElpd2lhRzl6ZENJNkltVTBOekJqWkRsall6STVOakJoTVRaa056YzRNRGM0WkdRMk5qRmlObVExTG0xdlltZHpiR0l1ZEdKallXTm9aUzVqYjIwaUxDSndZWFJvSWpvaVhDOGlMQ0owYkhNaU9pSWlmUT09DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVNU9UazVYSFUyWlRKbUxWeDFOR1l4T0Z4MU5UTXhOakl0UjJWdGFXNXBJaXdpWVdSa0lqb2liUzVqYm0xcWFXNHVibVYwSWl3aWNHOXlkQ0k2SWpFMk5qTXlJaXdpYVdRaU9pSXlOalEwTW1JeVlpMHdZVGxtTFRRMU1EUXRPRE0xWXkwNU1qWmtZMlZtTXpVM01UQWlMQ0poYVdRaU9pSXdJaXdpYm1WMElqb2lkM01pTENKMGVYQmxJam9pYm05dVpTSXNJbWh2YzNRaU9pSmxORGN3WTJRNVkyTXlPVFl3WVRFMlpEYzNPREEzT0dSa05qWXhZalprTlM1dGIySm5jMnhpTG5SaVkyRmphR1V1WTI5dElpd2ljR0YwYUNJNklsd3ZJaXdpZEd4eklqb2lJbjA9DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVNU9UazVYSFUyWlRKbUxWeDFOR1l4T0Z4MU5UTXhOak10UjJWdGFXNXBJaXdpWVdSa0lqb2lkQzVqYm0xcVkyNHVZM2x2ZFNJc0luQnZjblFpT2lJeE5qWXpNaUlzSW1sa0lqb2lNalkwTkRKaU1tSXRNR0U1WmkwME5UQTBMVGd6TldNdE9USTJaR05sWmpNMU56RXdJaXdpWVdsa0lqb2lNQ0lzSW01bGRDSTZJbmR6SWl3aWRIbHdaU0k2SW01dmJtVWlMQ0pvYjNOMElqb2laVFEzTUdOa09XTmpNamsyTUdFeE5tUTNOemd3Tnpoa1pEWTJNV0kyWkRVdWJXOWlaM05zWWk1MFltTmhZMmhsTG1OdmJTSXNJbkJoZEdnaU9pSmNMeUlzSW5Sc2N5STZJaUo5DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVNU9UazVYSFUyWlRKbVYwRlFMVngxTkdZeE9GeDFOVE14TmkxSFpXMXBibWtpTENKaFpHUWlPaUp3YkdGdVlpNXRiMnBqYmk1amIyMGlMQ0p3YjNKMElqb2lNVFkyTWpJaUxDSnBaQ0k2SWpJMk5EUXlZakppTFRCaE9XWXRORFV3TkMwNE16VmpMVGt5Tm1SalpXWXpOVGN4TUNJc0ltRnBaQ0k2SWpBaUxDSnVaWFFpT2lKM2N5SXNJblI1Y0dVaU9pSnViMjVsSWl3aWFHOXpkQ0k2SW1VME56QmpaRGxqWXpJNU5qQmhNVFprTnpjNE1EYzRaR1EyTmpGaU5tUTFMbTF2WW1kemJHSXVkR0pqWVdOb1pTNWpiMjBpTENKd1lYUm9Jam9pWEM4aUxDSjBiSE1pT2lJaWZRPT0NCnZtZXNzOi8vZXlKMklqb2lNaUlzSW5Ceklqb2lYSFU1T1RrNVhIVTJaVEptVjBGUUxWeDFOR1l4T0Z4MU5UTXhOakl0UjJWdGFXNXBJaXdpWVdSa0lqb2liUzVqYm0xcWFXNHVibVYwSWl3aWNHOXlkQ0k2SWpFMk5qSXlJaXdpYVdRaU9pSXlOalEwTW1JeVlpMHdZVGxtTFRRMU1EUXRPRE0xWXkwNU1qWmtZMlZtTXpVM01UQWlMQ0poYVdRaU9pSXdJaXdpYm1WMElqb2lkM01pTENKMGVYQmxJam9pYm05dVpTSXNJbWh2YzNRaU9pSmxORGN3WTJRNVkyTXlPVFl3WVRFMlpEYzNPREEzT0dSa05qWXhZalprTlM1dGIySm5jMnhpTG5SaVkyRmphR1V1WTI5dElpd2ljR0YwYUNJNklsd3ZJaXdpZEd4eklqb2lJbjA9DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVNU9UazVYSFUyWlRKbVYwRlFMVngxTkdZeE9GeDFOVE14TmpNdFIyVnRhVzVwSWl3aVlXUmtJam9pZEM1amJtMXFZMjR1WTNsdmRTSXNJbkJ2Y25RaU9pSXhOall5TWlJc0ltbGtJam9pTWpZME5ESmlNbUl0TUdFNVppMDBOVEEwTFRnek5XTXRPVEkyWkdObFpqTTFOekV3SWl3aVlXbGtJam9pTUNJc0ltNWxkQ0k2SW5keklpd2lkSGx3WlNJNkltNXZibVVpTENKb2IzTjBJam9pWlRRM01HTmtPV05qTWprMk1HRXhObVEzTnpnd056aGtaRFkyTVdJMlpEVXViVzlpWjNOc1lpNTBZbU5oWTJobExtTnZiU0lzSW5CaGRHZ2lPaUpjTHlJc0luUnNjeUk2SWlKOQ0Kdm1lc3M6Ly9leUoySWpvaU1pSXNJbkJ6SWpvaVhIVTFNemN3WEhVMVpXRTJMVngxTkdZeE9GeDFOVE14TmlJc0ltRmtaQ0k2SW5Cc1lXNWlMbTF2YW1OdUxtTnZiU0lzSW5CdmNuUWlPaUl4TmpZeU5pSXNJbWxrSWpvaU1qWTBOREppTW1JdE1HRTVaaTAwTlRBMExUZ3pOV010T1RJMlpHTmxaak0xTnpFd0lpd2lZV2xrSWpvaU1DSXNJbTVsZENJNkluZHpJaXdpZEhsd1pTSTZJbTV2Ym1VaUxDSm9iM04wSWpvaVpUUTNNR05rT1dOak1qazJNR0V4Tm1RM056Z3dOemhrWkRZMk1XSTJaRFV1Ylc5aVozTnNZaTUwWW1OaFkyaGxMbU52YlNJc0luQmhkR2dpT2lKY0x5SXNJblJzY3lJNklpSjkNCnZtZXNzOi8vZXlKMklqb2lNaUlzSW5Ceklqb2lYSFUxTTJZd1hIVTJaVGRsTFZ4MU5HWXhPRngxTlRNeE5pSXNJbUZrWkNJNkluQnNZVzVpTG0xdmFtTnVMbU52YlNJc0luQnZjblFpT2lJeE5qWXhOaUlzSW1sa0lqb2lNalkwTkRKaU1tSXRNR0U1WmkwME5UQTBMVGd6TldNdE9USTJaR05sWmpNMU56RXdJaXdpWVdsa0lqb2lNQ0lzSW01bGRDSTZJbmR6SWl3aWRIbHdaU0k2SW01dmJtVWlMQ0pvYjNOMElqb2laVFEzTUdOa09XTmpNamsyTUdFeE5tUTNOemd3Tnpoa1pEWTJNV0kyWkRVdWJXOWlaM05zWWk1MFltTmhZMmhsTG1OdmJTSXNJbkJoZEdnaU9pSmNMeUlzSW5Sc2N5STZJaUo5DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVMU0yWXdYSFUyWlRkbExWeDFOR1l4T0Z4MU5UTXhOakl0UjFCVUlpd2lZV1JrSWpvaWJTNWpibTFxYVc0dWJtVjBJaXdpY0c5eWRDSTZJakUyTmpFMklpd2lhV1FpT2lJeU5qUTBNbUl5WWkwd1lUbG1MVFExTURRdE9ETTFZeTA1TWpaa1kyVm1NelUzTVRBaUxDSmhhV1FpT2lJd0lpd2libVYwSWpvaWQzTWlMQ0owZVhCbElqb2libTl1WlNJc0ltaHZjM1FpT2lKbE5EY3dZMlE1WTJNeU9UWXdZVEUyWkRjM09EQTNPR1JrTmpZeFlqWmtOUzV0YjJKbmMyeGlMblJpWTJGamFHVXVZMjl0SWl3aWNHRjBhQ0k2SWx3dklpd2lkR3h6SWpvaUluMD0NCnZtZXNzOi8vZXlKMklqb2lNaUlzSW5Ceklqb2lYSFUxTTJZd1hIVTJaVGRsTFZ4MU5HWXhPRngxTlRNeE5qTWlMQ0poWkdRaU9pSjBMbU51YldwamJpNWplVzkxSWl3aWNHOXlkQ0k2SWpFMk5qRTJJaXdpYVdRaU9pSXlOalEwTW1JeVlpMHdZVGxtTFRRMU1EUXRPRE0xWXkwNU1qWmtZMlZtTXpVM01UQWlMQ0poYVdRaU9pSXdJaXdpYm1WMElqb2lkM01pTENKMGVYQmxJam9pYm05dVpTSXNJbWh2YzNRaU9pSmxORGN3WTJRNVkyTXlPVFl3WVRFMlpEYzNPREEzT0dSa05qWXhZalprTlM1dGIySm5jMnhpTG5SaVkyRmphR1V1WTI5dElpd2ljR0YwYUNJNklsd3ZJaXdpZEd4eklqb2lJbjA9DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVM1pqaGxYSFUxTm1aa1RFRXRYSFUwWmpFNFhIVTFNekUyTFVkUVZDSXNJbUZrWkNJNkluQnNZVzVpTG0xdmFtTnVMbU52YlNJc0luQnZjblFpT2lJeE5qWTBPQ0lzSW1sa0lqb2lNalkwTkRKaU1tSXRNR0U1WmkwME5UQTBMVGd6TldNdE9USTJaR05sWmpNMU56RXdJaXdpWVdsa0lqb2lNQ0lzSW01bGRDSTZJbmR6SWl3aWRIbHdaU0k2SW01dmJtVWlMQ0pvYjNOMElqb2laVFEzTUdOa09XTmpNamsyTUdFeE5tUTNOemd3Tnpoa1pEWTJNV0kyWkRVdWJXOWlaM05zWWk1MFltTmhZMmhsTG1OdmJTSXNJbkJoZEdnaU9pSmNMeUlzSW5Sc2N5STZJaUo5DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVM1pqaGxYSFUxTm1aa1RFRXRYSFUwWmpFNFhIVTFNekUyTWkxSFVGUWlMQ0poWkdRaU9pSnRMbU51YldwcGJpNXVaWFFpTENKd2IzSjBJam9pTVRZMk5EZ2lMQ0pwWkNJNklqSTJORFF5WWpKaUxUQmhPV1l0TkRVd05DMDRNelZqTFRreU5tUmpaV1l6TlRjeE1DSXNJbUZwWkNJNklqQWlMQ0p1WlhRaU9pSjNjeUlzSW5SNWNHVWlPaUp1YjI1bElpd2lhRzl6ZENJNkltVTBOekJqWkRsall6STVOakJoTVRaa056YzRNRGM0WkdRMk5qRmlObVExTG0xdlltZHpiR0l1ZEdKallXTm9aUzVqYjIwaUxDSndZWFJvSWpvaVhDOGlMQ0owYkhNaU9pSWlmUT09DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVM1pqaGxYSFUxTm1aa1RFRXRYSFUwWmpFNFhIVTFNekUyTXkxSFVGUWlMQ0poWkdRaU9pSjBMbU51YldwamJpNWplVzkxSWl3aWNHOXlkQ0k2SWpFMk5qUTRJaXdpYVdRaU9pSXlOalEwTW1JeVlpMHdZVGxtTFRRMU1EUXRPRE0xWXkwNU1qWmtZMlZtTXpVM01UQWlMQ0poYVdRaU9pSXdJaXdpYm1WMElqb2lkM01pTENKMGVYQmxJam9pYm05dVpTSXNJbWh2YzNRaU9pSmxORGN3WTJRNVkyTXlPVFl3WVRFMlpEYzNPREEzT0dSa05qWXhZalprTlM1dGIySm5jMnhpTG5SaVkyRmphR1V1WTI5dElpd2ljR0YwYUNJNklsd3ZJaXdpZEd4eklqb2lJbjA9DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVMU1tRXdYSFUyTW1abVhIVTFPVEkzTFZ4MU5HWXhPRngxTlRNeE5pSXNJbUZrWkNJNkluQnNZVzVpTG0xdmFtTnVMbU52YlNJc0luQnZjblFpT2lJeE5qWTBNU0lzSW1sa0lqb2lNalkwTkRKaU1tSXRNR0U1WmkwME5UQTBMVGd6TldNdE9USTJaR05sWmpNMU56RXdJaXdpWVdsa0lqb2lNQ0lzSW01bGRDSTZJbmR6SWl3aWRIbHdaU0k2SW01dmJtVWlMQ0pvYjNOMElqb2laVFEzTUdOa09XTmpNamsyTUdFeE5tUTNOemd3Tnpoa1pEWTJNV0kyWkRVdWJXOWlaM05zWWk1MFltTmhZMmhsTG1OdmJTSXNJbkJoZEdnaU9pSmNMeUlzSW5Sc2N5STZJaUo5DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVMU1tRXdYSFUyTW1abVhIVTFPVEkzTFZ4MU5HWXhPRngxTlRNeE5qSWlMQ0poWkdRaU9pSnRMbU51YldwcGJpNXVaWFFpTENKd2IzSjBJam9pTVRZMk5ERWlMQ0pwWkNJNklqSTJORFF5WWpKaUxUQmhPV1l0TkRVd05DMDRNelZqTFRreU5tUmpaV1l6TlRjeE1DSXNJbUZwWkNJNklqQWlMQ0p1WlhRaU9pSjNjeUlzSW5SNWNHVWlPaUp1YjI1bElpd2lhRzl6ZENJNkltVTBOekJqWkRsall6STVOakJoTVRaa056YzRNRGM0WkdRMk5qRmlObVExTG0xdlltZHpiR0l1ZEdKallXTm9aUzVqYjIwaUxDSndZWFJvSWpvaVhDOGlMQ0owYkhNaU9pSWlmUT09DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVMU1tRXdYSFUyTW1abVhIVTFPVEkzTFZ4MU5HWXhPRngxTlRNeE5qTWlMQ0poWkdRaU9pSjBMbU51YldwamJpNWplVzkxSWl3aWNHOXlkQ0k2SWpFMk5qUXhJaXdpYVdRaU9pSXlOalEwTW1JeVlpMHdZVGxtTFRRMU1EUXRPRE0xWXkwNU1qWmtZMlZtTXpVM01UQWlMQ0poYVdRaU9pSXdJaXdpYm1WMElqb2lkM01pTENKMGVYQmxJam9pYm05dVpTSXNJbWh2YzNRaU9pSmxORGN3WTJRNVkyTXlPVFl3WVRFMlpEYzNPREEzT0dSa05qWXhZalprTlM1dGIySm5jMnhpTG5SaVkyRmphR1V1WTI5dElpd2ljR0YwYUNJNklsd3ZJaXdpZEd4eklqb2lJbjA9DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVMVptSTNYSFUxTm1aa0xWeDFOR1l4T0Z4MU5UTXhOaUlzSW1Ga1pDSTZJbkJzWVc1aUxtMXZhbU51TG1OdmJTSXNJbkJ2Y25RaU9pSXhOalkwTkNJc0ltbGtJam9pTWpZME5ESmlNbUl0TUdFNVppMDBOVEEwTFRnek5XTXRPVEkyWkdObFpqTTFOekV3SWl3aVlXbGtJam9pTUNJc0ltNWxkQ0k2SW5keklpd2lkSGx3WlNJNkltNXZibVVpTENKb2IzTjBJam9pWlRRM01HTmtPV05qTWprMk1HRXhObVEzTnpnd056aGtaRFkyTVdJMlpEVXViVzlpWjNOc1lpNTBZbU5oWTJobExtTnZiU0lzSW5CaGRHZ2lPaUpjTHlJc0luUnNjeUk2SWlKOQ0Kdm1lc3M6Ly9leUoySWpvaU1pSXNJbkJ6SWpvaVhIVTFabUkzWEhVMU5tWmtMVngxTkdZeE9GeDFOVE14TmpJaUxDSmhaR1FpT2lKdExtTnViV3BwYmk1dVpYUWlMQ0p3YjNKMElqb2lNVFkyTkRRaUxDSnBaQ0k2SWpJMk5EUXlZakppTFRCaE9XWXRORFV3TkMwNE16VmpMVGt5Tm1SalpXWXpOVGN4TUNJc0ltRnBaQ0k2SWpBaUxDSnVaWFFpT2lKM2N5SXNJblI1Y0dVaU9pSnViMjVsSWl3aWFHOXpkQ0k2SW1VME56QmpaRGxqWXpJNU5qQmhNVFprTnpjNE1EYzRaR1EyTmpGaU5tUTFMbTF2WW1kemJHSXVkR0pqWVdOb1pTNWpiMjBpTENKd1lYUm9Jam9pWEM4aUxDSjBiSE1pT2lJaWZRPT0NCnZtZXNzOi8vZXlKMklqb2lNaUlzSW5Ceklqb2lYSFU0TW1ZeFhIVTFObVprTFZ4MU5HWXhPRngxTlRNeE5pMUhVRlFpTENKaFpHUWlPaUp3YkdGdVlpNXRiMnBqYmk1amIyMGlMQ0p3YjNKMElqb2lNVFkyTkRVaUxDSnBaQ0k2SWpJMk5EUXlZakppTFRCaE9XWXRORFV3TkMwNE16VmpMVGt5Tm1SalpXWXpOVGN4TUNJc0ltRnBaQ0k2SWpBaUxDSnVaWFFpT2lKM2N5SXNJblI1Y0dVaU9pSnViMjVsSWl3aWFHOXpkQ0k2SW1VME56QmpaRGxqWXpJNU5qQmhNVFprTnpjNE1EYzRaR1EyTmpGaU5tUTFMbTF2WW1kemJHSXVkR0pqWVdOb1pTNWpiMjBpTENKd1lYUm9Jam9pWEM4aUxDSjBiSE1pT2lJaWZRPT0NCnZtZXNzOi8vZXlKMklqb2lNaUlzSW5Ceklqb2lYSFU0TW1ZeFhIVTFObVprTFZ4MU5HWXhPRngxTlRNeE5qSWlMQ0poWkdRaU9pSnRMbU51YldwcGJpNXVaWFFpTENKd2IzSjBJam9pTVRZMk5EVWlMQ0pwWkNJNklqSTJORFF5WWpKaUxUQmhPV1l0TkRVd05DMDRNelZqTFRreU5tUmpaV1l6TlRjeE1DSXNJbUZwWkNJNklqQWlMQ0p1WlhRaU9pSjNjeUlzSW5SNWNHVWlPaUp1YjI1bElpd2lhRzl6ZENJNkltVTBOekJqWkRsall6STVOakJoTVRaa056YzRNRGM0WkdRMk5qRmlObVExTG0xdlltZHpiR0l1ZEdKallXTm9aUzVqYjIwaUxDSndZWFJvSWpvaVhDOGlMQ0owYkhNaU9pSWlmUT09DQp2bWVzczovL2V5SjJJam9pTWlJc0luQnpJam9pWEhVNE1tWXhYSFUxTm1aa0xWeDFOR1l4T0Z4MU5UTXhOak1pTENKaFpHUWlPaUowTG1OdWJXcGpiaTVqZVc5MUlpd2ljRzl5ZENJNklqRTJOalExSWl3aWFXUWlPaUl5TmpRME1tSXlZaTB3WVRsbUxUUTFNRFF0T0RNMVl5MDVNalprWTJWbU16VTNNVEFpTENKaGFXUWlPaUl3SWl3aWJtVjBJam9pZDNNaUxDSjBlWEJsSWpvaWJtOXVaU0lzSW1odmMzUWlPaUpsTkRjd1kyUTVZMk15T1RZd1lURTJaRGMzT0RBM09HUmtOall4WWpaa05TNXRiMkpuYzJ4aUxuUmlZMkZqYUdVdVkyOXRJaXdpY0dGMGFDSTZJbHd2SWl3aWRHeHpJam9pSW4wPQ0K
+https://msub.建森电器.com/api/v1/client/subscribe?token=2738dbe954e277d813dfc2d0ae0be2d6
+http get https://msub.建森电器.com/api/v1/client/subscribe?token=2738dbe954e277d813dfc2d0ae0be2d6
+http get "https://msub.建森电器.com/api/v1/client/subscribe?token=2738dbe954e277d813dfc2d0ae0be2d6"
+http get
+http get -h
+http https://msub.建森电器.com/api/v1/client/subscribe?token=2738dbe954e277d813dfc2d0ae0be2d6
+http -h
+http https://msub.建森电器.com/api/v1/client/subscribe?token=2738dbe954e277d813dfc2d0ae0be2d6
+http get https://msub.xn--m7r52rosihxm.com/api/v1/client/subscribe?token=2738dbe954e277d813dfc2d0ae0be2d6
+http get https://msub.xn--m7r52rosihxm.com/api/v1/client/subscribe?token=2738dbe954e277d813dfc2d0ae0be2d6 | from bash64
+base64
+base64 -h
+base64 --help
+http get https://msub.xn--m7r52rosihxm.com/api/v1/client/subscribe?token=2738dbe954e277d813dfc2d0ae0be2d6 | base64 -d
+http get https://msub.xn--m7r52rosihxm.com/api/v1/client/subscribe?token=2738dbe954e277d813dfc2d0ae0be2d6 | save a.tmp
+mihomo
+mihomo -h
+mihomo -config a.tmp
+mihomo -f a.tmp
+mihomo -d .
+ls
+nvim config.yaml 
+rm config.yaml
+paru -Ss clash
+paru -S clash-verge-rev-bin
+spss clash
+nvim
+sps metacubexd-bin
+metacube
+metacubexd
+metacubex
+metacubex -h
+/usr/bin/metaflac
+ls
+clash
+mihomo -h
+ls
+v2ray
+v2raya
+paru -S mihomo-party-bin
+gdn
+gdb-
+/usr/bin/gdb-add-index
+/usr/bin/gdb-add-index -h
+/usr/bin/gdb-add-index --help
+ls
+sudo v2raya
+clash-verge-rev
+spss clash
+spr metacubexd-bin
+spr v2ray*
+sprsc v2ray 
+false
+true
+sudo pacman -Syu niri xwayland-satellite xdg-desktop-portal-gnome xdg-desktop-portal-gtk alacritty<\n>paru -S dms-shell-bin matugen wl-clipboard cliphist cava qt6-multimedia-ffmpeg<\n>systemctl --user add-wants niri.service dms
+sudo pacman -Syu
+paru -S dms-shell-bin matugen wl-clipboard cliphist cava qt6-multimedia-ffmpeg
+systemctl --user add-wants niri.service dms
+ls
+sudo pacman -R niri xwayland-satellite xdg-desktop-portal-gnome xdg-desktop-portal-gtk alacritty
+sudo pacman -R niri xwayland-satellite xdg-desktop-portal-gnome alacritty
+sudo pacman -Rs niri xwayland-satellite xdg-desktop-portal-gnome alacritty
+sudo pacman -Rsc niri xwayland-satellite xdg-desktop-portal-gnome alacritty
+sudo pacman -Rs niri xwayland-satellite xdg-desktop-portal-gnome alacritty
+paru -Rs dms-shell-bin matugen wl-clipboard cliphist cava qt6-multimedia-ffmpeg
+paru -Rsu dms-shell-bin matugen wl-clipboard cliphist cava qt6-multimedia-ffmpeg
+sudo nvim /etc/fstab
+genfstab
+genfstab -U
+genfstab -U /
+genfstab -U / | save /etc/fstab
+genfstab -U / | save -f /etc/fstab
+sudo mv /etc/fstab /etc/fstab.old
+genfstab -U / | save -f /etc/fstab
+genfstab -U / | sudo save -f /etc/fstab
+genfstab -U / | save -f /etc/fstab
+save
+save -h
+sudo genfstab -U / | save -f /etc/fstab
+genfstab -U / | save -f /etc/fstab
+su
+ls
+nvim /etc/fstab 
+exit
+dust
+sps onlyoffice-bin 
+spss wps
+spss word
+spss
+spss lib
+ls
+zl
+zl a
+z dev
+ls
+cd python/
+ls
+mkdir pytorch_tutorial
+cd pytorch_tutorial/
+uv init
+uv add pytorch
+spss freecad
+sps freecad
+ls
+exit
+mkdir Temp
+cd Temp/
+mkdir g
+cd g
+git init
+nvim a.md
+git add .
+git status 
+git diff
+gc
+git commit 
+git status
+ls
+git
+git diff
+git status
+nvim a.md 
+git diff
+diff
+diff --git a/a.md b/a.md
+git diff
+git status
+git add a.md 
+git diff
+git diff --staged
+git diff --cached 
+ls
+git stauts
+git status 
+git restore
+git restore --staged a.md
+ls
+git status 
+git diff
+git diff --cached 
+sps obsidian
+~
+z dev
+ls
+git clone https://github.com/BreakingLead/note
+git clone git@github.com:BreakingLead/note.git
+ls ~/.ssh
+ssh-keygen -t ed25519 -C "breakingleadqwq@gmail.com"
+ssh-agent
+ssh-agent | sh
+ssh-add
+ssh-agent | sh
+ssh-agent -s
+ssh-agent -s | sh
+ssh-agent -sh
+ssh-agent -s
+exec
+exec -h
+zl
+.ssh
+~/.ssh
+ls
+nvim id_ed25519 
+nvim id_ed25519.pub 
+.ssh
+cd ~/.ssh
+ls
+cat id_ed25519.pub 
+git clone git@github.com:BreakingLead/note.git
+z dev
+ls
+git@github.com:BreakingLead/note.git
+git clone git@github.com:BreakingLead/note.git
+ssh-add
+ssh-agent
+systemctl enable --h
+systemctl enable -h
+systemctl enable --help
+man systemctl enable
+ssh-agent
+ssh-agentsh
+sh
+git clone git@github.com:BreakingLead/note.git
+ssh -T git@github.com<\n># Attempts to ssh to GitHub<\n>
+ssh -T git@github.com
+ssh -h
+man ssh
+ssh -T git@github.com
+bash
+ls
+.config
+~/.config
+ls
+cd .ssh
+ls
+cd ..
+.ssh/
+ls
+nvim
+ssh -T git@github.com
+nvim config 
+ssh -T git@github.com
+~/Dev
+ls
+git clone git@github.com:BreakingLead/note.git
+cd ..
+ls
+rm tmp.txt
+rm x
+ls
+rm -rf new-game-project/
+ls paru/
+rm -rf paru/
+ls
+rm a.tmp
+rm cache.db
+rm chs.reg
+cd dev
+ls
+cd Dev/
+ls
+cd ../Temp/
+ls
+cd g
+ls
+z lean
+ls
+code .
+ls
+exit
+ls
+z temp
+ls
+z g
+ls
+git log
+git status
+git commit -ma
+git commit -a -m 2
+git log
+git patch
+git log 
+git log -p
+git log
+git log --pretty
+git log --pretty=oneline
+git log --pretty=short
+git log --pretty=full
+git log --pretty=fuller
+git log --graph
+git log --oneline
+cd ../..
+ls
+mkdir web
+cd web
+ls
+git clone git@github.com:BreakingLead/lead-blog.git
+cd lead-blog/
+pnpm
+cd ..
+ls
+rm -rf lead-blog/
+git clone git@github.com:BreakingLead/breakinglead.github.io.git
+ls
+git clone git@github.com:BreakingLead/breakinglead.github.io.git
+dust
+cd breakinglead.github.io/
+ls
+code .
+rm -rf *
+ls
+ls -a
+git add .
+git status
+git commit -a -m "Clear the project"
+pnpm create astro@latest
+git config --global alias.co checkout
+git config --global alias.st status
+git config --global alias.br branch
+git config --global alias.sw switch
+git config --global alias.ci commit
+spss antigravity
+nvim
+ls
+z dev
+ls
+z ocaml
+ls
+cd hello/
+ls
+exit
+z nvim
+z .config
+z nvim
+ls
+nvim .
+fastfetch
+spss antigravity
+paru -Ss antigravity
+nvim
+ls
+z ~
+ls
+z temp
+ls
+cd g
+git log
+git branch testing
+git log
+git log --oneline
+git log --oneline --decorate
+git checkout testing 
+git switch master 
+git switch testing 
+git checkout HEAD 
+git log
+git l
+git log
+ls
+nvim a.md
+git commit -a -m "testing 1"
+git log --oneline --decorate
+git checkout master
+bat a.md 
+git checkout testing 
+bat a.md 
+git checkout master 
+ls
+git log
+git log --oneline --decorate
+nvim a.md
+git commit -a -m "main 1"
+git log
+git config --global alias.loga log --oneline --decorate --graph --all
+git config --global alias.loga git log --oneline --decorate --graph --all
+git config --global alias.loga -- log --oneline --decorate --graph --all
+git config --global alias.loga "log --oneline --decorate --graph --all"
+git loga
+git merge testing
+git status
+nvim a.md
+git add a.md
+git commit
+git loga
+git branch -d testing
+git loga
+nvim a.lua
+git commit -a -m "create add"
+git add a.lua 
+git commit -a -m "create add"
+git log
+git loga
+ls
+git checkout -b fix
+nvim a.lua
+git commit -a -m "create type"
+git loga
+git checkout master
+git merge fix
+git loga
+git branch -d fix
+git loga
+git branch
+paru -Ss antigravity
+paru -S antigravity-tools-bin
+sps vlc
+paru -Ss splayer
+paru -S splayer
+kd transplant
+man git rebase
+git loga
+git show 90
+git show 902
+git show 902a
+git show 902b1d5
+git reflog
+git show master
+git reflog master
+git show HEAD
+git show HEAD^
+git show HEAD^^
+git show HEAD^^^
+git log
+git loda
+git loga
+git show HEAD^^
+git show HEAD^^^2
+git commit -m "new"
+touch new
+git commit -a -m "new"
+git add .
+git commit -a -m "new"
+ls
+git rlog
+git loga
+git checkout -b fix
+nvim new
+git commit -a -m "new"
+git commit --amend
+git rlog
+git loga
+nvim new
+git stash 
+git status
+git branch
+git loga
+ls
+bat new
+git stash pop
+ls
+bat new
+git stash --keep-index
+git stash po
+git stash pop
+git add new
+git stash --keep-index
+git status
+git stash pop
+git status
+man git stash
+ls
+git log
+git loga
+git rebase master
+git st
+git add .
+git commit -a -m "fixed"
+git st
+git rebase master
+gst
+git status
+git branch
+git rlog
+git loga
+git checkout master
+git merge 907b
+git loga
+git branch -d fix
+ls
+git log
+git diff 
+git diff HEAD^
+git diff HEAD^^
+git diff HEAD^^^
+git diff HEAD^^^^
+git loga
+l
+rm -rf *
+git add .
+git ci -m "delete everything"
+git loga
+nvim a.lua
+git add a.lua
+git commit -a -m "local a"
+nvim a.lua
+git add a.lua
+git commit -a -m "local b"
+git loga
+git reset --soft c52d
+git loga
+git reflog
+git log
+git loga
+git status
+git reset --hard c611
+git loga
+git status
+git reset HEAD^
+git status
+git add a.lua
+git commit -a -m "local b"
+git loga
+git reset --hard c611
+git loga
+git reset HEAD^^^ --soft
+git loga
+git status
+git commit -a -m "amend"
+git status
+git loga
+ls
+nvim a.lua 
+paru -S antigravity-tools-bin
+/usr/bin/antigravity_tools
+WEBKIT_DISABLE_DMABUF_RENDERER=1 
+load-env {WEBKIT_DISABLE_DMABUF_RENDERER : 1 }
+/usr/bin/antigravity_tools
+load-env -h
+env
+config nu
+source $nu.config-path
+spss claude
+paru -Ss claude
+paru -Ss claude code
+ntfsfix -d /dev/sda1
+ntfsfix /dev/sda1
+chksd
+lsblk
+sudo ntfsfix -d /dev/sda1
+sudo ntfsfix -h
+paru -S claude-code
+claude
+config nu
+claude
+config nu
+source $nu.config-path
+config nu
+source $nu.config-path
+claude
+claude -h
+spss antigravity
+claude hello
+paru -S antigravity
+/
+dust
+dust -h
+dust -x
+cd ~
+dust -x
+cd Downloads/
+dust 
+ls
+rm RG35XXPRO-V1.0.1-EN16GB-250520.IMG.7z
+dust
+rm `tenoke-rain.rrAlJqhZ.world.the.watcher(1).iso.part`
+rm GT_New_Horizons_2.P9xxMI8s.8.3_Java_17-25.zip.part
+rm GT_New_Horizons_2.sKzbRJhx.8.3_Server_Java_17-25.zip.part
+dust
+rm mineways.zip
+mkdir -p src/layouts src/components src/content/blog src/styles
+npm run dev
+pnpm dev
+git init
+git branch -m main
+git branch -h
+git remote add origin git@github.com:BreakingLead/blog.git
+git branch -M main
+git push -u origin main
+ls
+git status
+git add .
+git commit -a -m "init"
+git status
+git push -u origin main
+pacman -Qi
+pacman -Qi<\n># 1. Parse text into records – e.g. split into stanzas, then lines, then key/value<\n>#    and extract "Name" and "Installed Size"<\n>| your-custom-parse-fn<\n># 2. Convert the size string (e.g. '123.45 MiB') into a numeric size field<\n>| your-size-normalize-fn<\n># 3. Sort by numeric size<\n>| sort-by size<\n>
+config nu
+source $nu.config-path
+pacma -Qi
+pacman -Qi
+help parse
+split
+help split 
+pacman -Qi
+pacman -Qi | split
+pacman -Qi | split row
+pacman -Qi | split row "\n\n"
+pacman -Qi | split row "\n\n" | each {}
+claude
+pacman -Qi
+pacman -Qi | awk '/^Name/{name=$3} /^Installed Size/{size=$4$5; print size " " name}' | sort -h
+sps expac
+sps
+sudo pacman -S expac
+expac -H M '%m\t%n' | sort -hr
+expac -H M '%m\t%n'
+expac -H M '%m\t%n' | sort
+expac -H M '%m\t%n' | split row
+expac -H M '%m\t%n' | split row "\n"
+expac -H M '%m\t%n' | split column
+expac -H M '%m\t%n' | split -h
+expac -H M '%m\t%n' | split row
+expac -H M '%m\t%n' | split row "\n" | for
+expac -H M '%m\t%n' | split row "\n" | each
+expac -H M '%m\t%n' | split row "\n" | each |row| {row}
+expac -H M '%m\t%n' | split row "\n" | each |row| {$row}
+expac -H M '%m\t%n' | split row "\n" | each -h |row| {$row}
+expac -H M '%m\t%n' | split row "\n" | each |row| {print $row}
+expac -H M '%m\t%n' | split row "\n" | each |row| {print $row}s
+source $nu.config-path
+pacman-size
+lines
+lines -h
+source $nu.config-path
+pacman-size
+source $nu.config-path
+pacman-size
+source $nu.config-path
+pacman-size
+source $nu.config-path
+pacman-size
+exit
+config nu
+sh
+exit
+nu
+cd ..
+git clone https://github.com/MarisaKirisame/ant.git
+ls
+cd ant
+code .
+make dependency
+pip install
+uv run pip
+uv pip install ./
+uv pip install ./ --system
+sps python-dominate
+make dependency
+/usr/bin/antigravity_tools
+kd redeem
+ls
+fd generate_report
+make
+make dependency
+sps python-matplotlib
+make dependency
+systemctl shutdown
+systemctl 
+shutdown
+pacman -Syyu
+sudo pacman -Syyu
+fd ghostt
+fd ghostty
+fd -H ghostty
+hx
+config nu
+sps yazi
+yazi
+file
+file h
+ls
+file ly-session.log 
+rm ly-session.log
+nvim hu 
+rm hu
+sudo pacman -S yazi ffmpeg 7zip jq poppler fd ripgrep fzf zoxide resvg imagemagick
+fzf
+yazi
+config nu
+zi
+fzf
+man fzf
+fzf
+zi
+ls
+sps rmpc
+rmpc
+sps mpd
+rmpc
+rmpc config
+rmpc config | ls
+rmpc config | cat
+rmpc config | bat
+rmpc config | save 
+rmpc config | save  -h
+rmpc config | save ~/.config/rmpc/config.ron
+mkdir ~/.config/rmpc
+rmpc config | save ~/.config/rmpc/config.ron
+yz
+y
+config nu
+mktemp
+mkls
+ls
+rm tmp.apTnsyYopo
+mktemp -h
+source $nu.config-path
+config nu
+source $nu.config-path
+config nu
+source $nu.config-path
+config nu
+source $nu.config-path
+config nu
+source $nu.config-path
+config nu
+source $nu.config-path
+config nu
+source $nu.config-path
+config nu
+source $nu.config-path
+y
+yazi -h
+yazi --cwd-file STDOUT
+ls
+bat STDOUT
+rm STDOUT
+open
+helpopen
+help open
+ya
+ls
+ls | sort 
+ls | sort-by modified
+ls | where
+ls | where -h
+ps
+^ps
+^ps -ef
+^ps
+man ps
+ps aux
+^ps aux
+man ps
+ps -ef
+&ps -ef
+^ps -ef
+^ps
+ps
+ps | describe 
+ld<\n>ld
+ls | sort-by size
+ls | sort-by name
+ls | sort-by name | reverse 
+ls | sort-by name | reverse  | first 
+ls | sort-by name | reverse  | get name
+ls | sort-by name | reverse  | get
+ls | sort-by name | reverse  | get -h
+[a b c]
+[a b c; d e f;]
+[a b c; d e f; ]
+[{A:1, B:2} {A:3, B:4}]
+ls
+ls | ps | where name =~ 'nu'
+ls | selectlsg
+ls
+glob
+glob **/*.rs
+s
+ls
+glob
+glob 
+"**/*.rs" | into 
+"**/*.rs" | into -h
+"**/*.rs" | into --help
+"**/*.rs" | into glob 
+"**/*.rs" | into glob | explore
+"**/*.rs" | into glob | describe 
+let rs = "**/*.rs" | into glob 
+rs
+$rs
+ls $rs
+[1 2 3]
+[1,2,3]
+null
+echo null
+echo ;
+echo s
+echo c
+echo cc
+cc
+echo sdj
+describe 
+describe x
+describe null
+null | describe
+1 | describe
+date
+date now
+date now | describe 
+date humanize 
+date now | date humanize 
+date now | date to-timezone UTC+8
+date now | date to-timezone -h
+date now | date to-timezone "+0500"
+date now | date to-timezone "+0800"
+date now | date to-timezone "US/Newyork"
+date now | date to-timezone "US"
+date now | date to-timezone "Asia/Shanghai"
+ls
+"a, b,c "
+"a, b,c "|split
+"a, b,c "|split column ","
+"a,b,c "|split column ","
+"a,b,c"|split column ","
+"a,b,c\n"|split column ","
+"a,b,c\ne,f,g"|split column ","
+"a,b,c\ne,f,g"|lines|split column ","
+"a,b,c\ne,f,g"|lines|<\n>
+"a,b,c\ne,f,g"|lines<\n>
+"a,b,c\ne,f,g"|lines | split column<\n>
+"a,b,c\ne,f,g"|lines | split column ","<\n>
+"a,b,c\ne,f,g"|lines | split column "," X Y Z<\n>
+parse
+parse --help
+"dog cat " | parse -r "do"
+"dog cat " | parse -r "(...)"
+"dog cat " | parse -r "(...) "
+"dog cat " | parse -r "(.+ )"
+"dog cat a=3 b=5 c=6" | parse -r ".=."
+"dog cat a=3 b=5 c=6" | parse -r "(.=.)"
+"dog cat a=3 b=5 c=6" | parse -r "(?:.=.)"
+"dog cat a=3 b=5 c=6" | parse -r "(?<uwu>.=.)"
+"dog cat a=3 b=5 c=6" | parse -r "(?<uwu>.=.)*"
+"dog cat a=3 b=5 c=6" | parse -r "(?<uwu>.=.)s"
+sps logseq
+spss logseq
+paru -Ss logseq
+paru -S logseq-desktop-bin
+dust .
+paru -S logseq-desktop
+paru -S logseq-desktop-bin
+paru -R logseq-desktop
+paru -R logseq-desktop-bin
+vim
+spr vim
+sprsc vim
+git
+fastgit
+lazygit
+sps gitui
+gitui
+ls
+z note
+ls
+zi
+z Dev/note/
+ls
+git
+git status
+git add .
+git commit -a -m "update"
+git log
+git loga
+git push -u origin main
+git loga
+git remote -h
+git remote
+git remote get-url
+git remote get-url origin
+ls
+bat push.nu 
+exit
+ls
+exit
+nvim push.nu 
+date now
+date now -h
+date now |format date 
+date now |format date "%+"
+date now |format date "%"
+date now |format date "%YY"
+date now |format date "%M"
+date now |format date "%D"
+format date
+format date -h
+date now |format date "%d"
+date now |format date "%D"
+./update.nu
+./push.nu
+nu ./push.nu
+nvim push.nu 
+nu ./push.nu
+paru -Ss picotron
+paru -S picotron
+yazi
+ls
+yazi
+y
+ls
+cd carts/
+ls
+z 
+ls
+cd dev
+z Dev
+ls
+cd python/
+ls
+mkdir assignment_procedure_texture
+cd assignment_procedure_texture/
+uv init
+nvim
+git add .
+gitui
+git status
+git log
+git config git config user.name "你的名字"<\n>git config user.email "你的邮箱"<\n>
+git config user.name "name"
+git config user.email "email@email.com"
+git log
+git rebase -i
+git rebase -i HEAD
+ls
+git status
+rm -rf .git
+nvim main.py 
+code .
+uv run
+overlay use .venv/bin/activate.nu 
+python main.py
+uv run main.py 
+uv run main.py
+ls -lh /home/lead/Dev/python/assignment_procedure_texture/output/
+find /home/lead/Dev/python/assignment_procedure_texture/output -type f -name "*.png"
+uv run main.py
+uv run main.py --debug
+git add .
+git init
+git add .
+git commit -a -m "1"
+uv run main.py
+pacman-size
+pamac
+dust .
+uv rm
+uv remove scipy
+uv clean
+uv add numpy pillow
+uv run main.py
+i
+y
+hx
+rmpc
+nvim ~/.config/rmpc/config.ron 
+ping bilibili.com
+nmtui
+ping bilibili.com
+ls
+z python
+ls
+cd assignment_procedure_texture/
+code .
+uv run main.py
+ping bilibili.com
+uv run main.py
+uv add noise
+overlay use /home/lead/Dev/python/assignment_procedure_texture/.venv/bin/activate.nu
+python test_noise.py
+uv run python main.py
+uv run python -c "import noise; print('Noise works:', noise.pnoise2(0.1, 0.1))"
+rm -rf output/*
+uv run echo test
+uv run python main.py
+uv run main.py
+uv run python -c "from PIL import Image; print(Image.open('output/albedo.png').size)"
+uv run main.py
+ipython
+pacman -Q
+pacman -Q -h
+man pacmanpacm
+pacman -Scc
+sudo pacman -Scc
+uv run main.py
+ipython
+uv run main.py
+uv run main.py\
+uv run main.py
+cat >> README.md <<EOF
+## Implementation Details
+The core of our procedural marble texture generation lies in the use of **Perlin Noise** combined with **Domain Warping**.
+### 1. Noise Generation
+We utilized the \`noise\` library, specifically the \`snoise2\` function (Simplex Noise), which offers better performance and fewer artifacts compared to classic Perlin noise. The noise helps in simulating the natural randomness found in marble veins.
+To ensure high-quality output, we set the resolution to **4096x4096**. The noise generation iterates over this grid:
+\`\`\`python<\n># Nested loop for noise generation<\n>for i, y in enumerate(y_coords):<\n>    for j, x in enumerate(x_coords):<\n>        noise_map[i, j] = get_noise(y, x)<\n>\`\`\`
+While this approach is computationally intensive in Python compared to vectorized operations, it provides clear control over coordinate mapping for this assignment.
+### 2. Domain Warping & Pattern Formation
+Marble veins are not straight; they are turbulent. We achieved this by applying **turbulence** to the phase of a sine wave:
+$$ P(x, y) = \\sin(x + y + turbulence \times noise(x, y)) $$
+We used a turbulence strength of \`2.0\`. We then biased the pattern using a power function (\`pattern ** 0.4\`) to create sharper, thinner veins characteristic of real marble.
+### 3. Texture Maps
+We generated three distinct maps to support Physically Based Rendering (PBR):
+- **Albedo Map**: Defines the base color. We interpolated between a creamy white base and dark grey veins.
+- **Roughness Map**: Varies surface smoothness. Veins are defined to be slightly rougher (value 60) than the smooth polished stone surface (value 20).
+- **Normal Map**: generated from the gradients of the pattern height map using the Sobel-like finite difference method. This adds simulated depth to the veins when lit.
+## Results & Reflection
+The final output is a 4k resolution texture set. The procedural approach allowed us to tune the "veininess" and color without manually drawing textures. 
+One challenge encountered was the generation time for 4k resolution using Python loops. Future improvements could involve fully vectorizing the noise generation or using a shader-based approach for real-time generation.
+EOF
+spss obs
+spss obs studio
+yazi
+y
+ls
+rmpc
+rmpc --help
+rmpc
+mpd
+systemctl start mpd
+mpd
+rmpc
+mpc
+spss chromium
+sps chromium
+spss edge
+paru -Ss microsoft edge
+paru -S microsoft-edge-dev-bin
+z web
+ls
+mkdir webgpu_tutorial
+cd webgpu_tutorial/
+vite
+pnpm vite
+pnpx vite
+ls
+sps bun
+bun init
+bun run index.ts 
+code .
+rm -rf *
+ls
+ls -a
+rm -rf .vite
+rm .gitignore
+pnpm add @types/webgpu
+cd vite-project/
+pnpm add @types/webgpu
+ntfsfix /dev/sda1
+sudo ntfsfix /dev/sda1
+sudo ntfsfix /dev/sda2
+lsblk
+sudo ntfsfix /dev/sda1
+mount /dev/sda1
+mount /dev/sda1 /mnt
+sudo mount /dev/sda1 /mnt
+sprsc cool-retro-term
+y
+nvim
+ipython
+z c
+z dev
+ls
+curl -h
+curl -fsSl
+curl -fsSL
+man curl
+wget 
+wget https://raw.githubusercontent.com/tsoding/nob.h/refs/heads/main/nob.h
+cc
+cc -o nob nob.c
+./nob
+wget https://raw.githubusercontent.com/tsoding/nob.h/refs/heads/main/nob.h
+git init
+paru -Ss davinci
+paru -S davinci-resolve
+fzf
+~
+fzf
+y
+ex
+nvim -h
+sps ex
+ed
+sps ed
+y
+nvim
+zl a
+exit
+z 
+test
+test -h
+help test
+path exists 
+path exists  -h
+path exists '.gitignore'
+git init --bare $HOME/.cfg
+git init --bare $"$(HOME)/.cfg"
+git init --bare $"$(home)/.cfg"
+$env.HOME
+git init --bare $"$(env.home)/.cfg"
+git init --bare $"$(env.HOME)/.dotfiles_git"
+git init --bare $"($env.HOME)/.dotfiles_git"
+config config --local status.showUntrackedFiles no
+cfg
+source $nu.config-path
+cfg
+cfg status
+ls
+ls -H
+ls -a
+cfg
+cfg status
+git init --bare "~/.dotfiles_git"
+rm -rf ~
+rm -rf `~`
+y
+source $nu.config-path
+cfg
+cfg status
+source $nu.config-path
+cfg status
+config nu
+spss victormono
+spss victor
+sps ttf-victor-mono-nerd
+fonts
+fonttools 
+ls
+nvim .config/ghostty/config 
+exit
+ghostty +list-fonts
+nvim .config/ghostty/config 
+nvim
+y
+sps wl-copy
+spss wl-copy
+spss wl copy
+sps wl-clipboard
+sps neovide
+nvim
+git init
+git load
+git loga
+git commit -a -m "1"
+ls
+rm -rf .git
+cd ezraytracer/
+git commit -a -m "1"
+git add .
+git commit -a -m "1"
+y
+resume
+&
+job spawn
+job
+job unfreeze 
+job list
+job unfreeze 
+jobs
+job list
+job
+fg
+bg
+job
+job unfreeze 
+paru -S opencode
+ssh terminal.shop
+opencode
+z rust
+ls
+cd ezraytracer/
+opencode -h
+opencode
+opencode completion
+nvim
+ipython
+spss openai
+antigravity_tools 
+ls
+cd random_data_files/
+ls
+ls | each cat
+ls | each {|it| bat $it}
+ls
+nvim data_005.txt 
+exit
+ls
+z rust
+ls
+cd ezraytracer/
+ls
+rm random_data_files/
+rm -rf random_data_files/
+opencode
+ls
+z c
+ls
+zi
+ls
+./nob
+z c
+zi
+ls
+opencode
+ls
+sps sqlite
+sqlite
+sqlite3
+cd ..
+..
+ls
+cd uncategorized/
+ls
+mkdir tmp
+cd tmp
+sqlite3 chinook.db
+md5
+md5sum 
+job unfreeze 
+sha256sum 
+echo 0 | sha256sum 
+z zig
+ls
+rm -rf *
+ls
+wget https://github.com/nothings/stb/raw/refs/heads/master/stb_image_write.h
+wget https://raw.githubusercontent.com/nothings/stb/refs/heads/master/stb_image_write.h
+ls
+nvim stb_image_write.h 
+spss raylib
+sps raylib
+nvim main.zig
+zig build-exe c-interop.zig -lc -lraylib
+zig build-exe main.zig -lc -lraylib
+ls
+./main
+ls
+cd ..
+spsyu
+sps yu
+sudo pacman -Syu
+paru -Ss rustdesk
+sps rustdesk
+opencode 
+bunx
+uv build -h
+spss code
+pacman -Qs code
+sudo pacman -Ss visual studio
+paru -Ss code
+paru -Ss visual studio
+paru -Syu
+paru -Su
+paru -S visual-studio-code-bin
+cython
+spss cython
+z lean
+ls
+nvim Main.lean 
+bunx oh-my-opencode install
+opencode
+y
+hx
+y
+ls
+hx
+z rust
+ls
+cd ezraytracer/
+hx 
+sps kdenlive
+z web
+ls
+mkdir tmp
+cd tmp
+ls
+nvim index.html
+code .
+pnpm init
+pnpm add vite
+pnpm vite
+npm install react@latest react-dom@latest next@latest
+job unfreeze 
+pnpm install react@latest react-dom@latest next@latest
+pnpm install
+pnpm next
+pnpm run next dev
+pnpm next dev
+pnpm run next dev
+ls
+lsblk
+fastfetch 
+fastfetch -h
+ff
+config nu
+nvim 
+spss
+sudo pacman -Syu
+nmtui
+ls
+lsblk
+fastfetch 
+spsyu
+spsy
+spsyu
+sudo pacman -Syu
+sudo nvim /etc/pacman.d/mirrorlist 
+sudo pacman -Syu
+sudo pacman -Syuing 
+ping bilibili.com
+sudo pacman -Syu
+sudo nvim /etc/pacman.d/mirrorlist 
+sudo pacman -Syu
+sps cataclysm-dda
+spss cataclysm-dda
+sps cataclysm-dda
+sudo pacman -Syu
+cataclysm
+ls
+gcc
+ls
+reboot
+ls
+sps chezmoi
+chezmoi init
+ls
+rm dotfiles/
+ls
+ls -a
+spr chezmoi
+git add -h
+man git add
+kd
+kd -h
+ls
+ls -l,
+ls -l
+ls -a
+y
+$nu
+config nu
+source $nu.config-path
+dotfiles
+dotfiles status
+cd ..
+dotfiles status
+config nu
+def greet [name = "Nushell"] {<\n>  $"Hello, ($name)!"<\n>}
+greet
+greet world
+$env.HOME
+$env
+$env |explore 
+hg
+z dev
+ls
+mkdir pr
+cd pr
+git clone git@github.com:BreakingLead/nushell.github.io.git
+git clone git@github.com:BreakingLead/nushell.github.io.git --depth 1
+git checkout -b typo_fix
+cd nushell.github.io/
+git checkout -b typo_fix
+pnpm run dev
+bun install
+pnpm install
+pnpm dev
+pnpm run dev
+npm run dev
+npm install
+nvim nushell.github.io/
+job unfreeze 
+ls
+curl cheat.sh/ln
+curl cheat.sh/fd
+curl cheat.sh/rg
+curl cheat.sh/ls
+curl cheat.sh/git
+curl cheat.sh/lua
+curl cheat.sh/lua/:learn
+curl cheat.sh/lua/:learn | bat
+z tmp
+cd ..
+ls
+mkdir lua
+z lua
+ls
+curl cheat.sh/rust
+curl cheat.sh/rust/
+curl cheat.sh/rust/regex
+curl cheat.sh/:help
+curl cheat.sh/:vim
+curl cheat.sh/s
+curl cheat.sh/vi
+curl cheat.sh/
+curl cheat.sh/:intro | bat
+sps tealdeer
+tldr git
+tldr --update
+tldr tldr
+tldr git clone
+tldr git
+curl cheat.sh/sht
+curl cheat.sh/sh
+sh
+alias
+config 
+config  nu
+source $nu.config-path
+ctsh lol
+ctsh ls
+ss
+cs
+config  nu
+source $nu.config-path
+cs lua
+tldr git add
+&&
+;
+help path
+help path exists
+help not
+help ! 
+help 
+help commands
+source $nu.config-path
+pwd
+pwd -h
+test
+test -h
+$env.PWD
+path
+source $nu.config-path
+~
+source $nu.config-path
+date
+date now
+date now | to string
+date now | string
+date now | to str
+date now | to -h
+date now | from 
+date now | from -h
+date now
+date now | as
+date now | as str
+to
+date now | to texzt
+date now | to text
+date now | to text | describe 
+date now | describe 
+date now
+date -h
+date now
+source $nu.config-path
+dotfiles-update 
+man git
+dotfiles add .config/nushell/
